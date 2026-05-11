@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="game-shell" aria-label="Snake game">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Arcade Classic</p>
+            <h1>Snake</h1>
+          </div>
+          <div class="scoreboard" aria-label="Game score">
+            <div>
+              <span>Score</span>
+              <strong id="score">0</strong>
+            </div>
+            <div>
+              <span>Best</span>
+              <strong id="best">0</strong>
+            </div>
+          </div>
+        </header>
+
+        <div class="controls">
+          <label class="select-wrap">
+            <span>Speed</span>
+            <select id="speed">
+              <option value="150">Calm</option>
+              <option value="115" selected>Quick</option>
+              <option value="85">Rapid</option>
+            </select>
+          </label>
+          <button id="start">Start</button>
+          <button id="pause">Pause</button>
+          <button id="restart">Restart</button>
+        </div>
+
+        <div class="arena-wrap">
+          <canvas id="game" width="600" height="600" aria-label="Snake board"></canvas>
+          <div id="overlay" class="overlay">
+            <strong>Press Start</strong>
+            <span>Use arrow keys or WASD</span>
+          </div>
+        </div>
+
+        <div class="touch-pad" aria-label="Touch controls">
+          <button data-dir="up">Up</button>
+          <button data-dir="left">Left</button>
+          <button data-dir="down">Down</button>
+          <button data-dir="right">Right</button>
+        </div>
+      </section>
+
+      <aside class="side-panel" aria-label="Game details">
+        <div class="metric">
+          <span>Length</span>
+          <strong id="length">3</strong>
+        </div>
+        <div class="metric">
+          <span>Level</span>
+          <strong id="level">1</strong>
+        </div>
+        <div class="metric">
+          <span>Status</span>
+          <strong id="status">Ready</strong>
+        </div>
+      </aside>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
